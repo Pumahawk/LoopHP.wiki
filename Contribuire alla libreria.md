@@ -1,0 +1,3 @@
+# Come contribuire alla libreria LoopHP
+
+Documentazione in sviluppo...

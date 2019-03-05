@@ -1,0 +1,3 @@
+# Configurare l'oggetto App
+
+Documentazione in sviluppo...
