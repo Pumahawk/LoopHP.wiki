@@ -1,0 +1,3 @@
+# Organizzazione del codice sorgente
+
+Documentazione in sviluppo...
