@@ -7,3 +7,7 @@ estenderne di gia' esistenti configurando correttamente LoopHP per aggiungere nu
 
 LoopHP garantisce un certo livello di trasportabilita'. Qualsiasi estensione creata puo' funzionare su qualsiasi
 applicazione indipendentemente dalla piattaforma. 
+
+# Indice Wiki
+
+* **[Contribuire alla libreria](https://github.com/Pumahawk/LoopHP/wiki/Contribuire-alla-libreria)**
