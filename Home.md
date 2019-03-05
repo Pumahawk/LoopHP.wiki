@@ -12,3 +12,4 @@ applicazione indipendentemente dalla piattaforma.
 
 * **[Contribuire alla libreria](https://github.com/Pumahawk/LoopHP/wiki/Contribuire-alla-libreria)**
 * **[Organizzazione del codice sorgente](https://github.com/Pumahawk/LoopHP/wiki/Organizzazione-del-codice-sorgente)**
+* **[Configurazione oggetto App](https://github.com/Pumahawk/LoopHP/wiki/Configurazione-oggetto-App)**
