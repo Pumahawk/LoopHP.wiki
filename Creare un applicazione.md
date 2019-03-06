@@ -7,7 +7,7 @@ gia' iniziate alle quali dobbiamo apportare delle modifiche.
 In questa guida immaginiamo di realizzare una applicazione web per la visualizzazione
 di un sito internet, prendendo spunto dal file di test ``test/App/Exemple/SimpleApplicationTest.php``.
 
-A differenza della guida sulla [Configurazione dell'oggetto App](https://github.com/Pumahawk/LoopHP/wiki/Configurazione-oggetto-App) mostriamo anche come 
+A differenza della guida sulla [Configurazione dell'oggetto App](Configurazione-oggetto-App) mostriamo anche come 
 l'organizzazione del controller e del template.
 
 Possiamo immaginare di voler strutturare la nostra applicazione in questo modo,
