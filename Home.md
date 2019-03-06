@@ -10,6 +10,7 @@ applicazione indipendentemente dalla piattaforma.
 
 # Indice Wiki
 
-* **[Contribuire alla libreria](https://github.com/Pumahawk/LoopHP/wiki/Contribuire-alla-libreria)**
-* **[Organizzazione del codice sorgente](https://github.com/Pumahawk/LoopHP/wiki/Organizzazione-del-codice-sorgente)**
-* **[Configurazione oggetto App](https://github.com/Pumahawk/LoopHP/wiki/Configurazione-oggetto-App)**
+* **[Contribuire alla libreria](Contribuire-alla-libreria)**
+* **[Organizzazione del codice sorgente](Organizzazione-del-codice-sorgente)**
+* **[Configurazione oggetto App](Configurazione-oggetto-App)**
+* **[Creare un'applicazione](Creare-un-applicazione)**
