@@ -15,3 +15,4 @@ applicazione indipendentemente dalla piattaforma.
 * **[Configurazione oggetto App](Configurazione-oggetto-App)**
 * **[Creare un'applicazione](Creare-un-applicazione)**
 * **[Usare i template](Template)**
+* **[Utilizzare il routing](Routing)**
