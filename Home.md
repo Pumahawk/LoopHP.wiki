@@ -16,3 +16,4 @@ applicazione indipendentemente dalla piattaforma.
 * **[Creare un'applicazione](Creare-un-applicazione)**
 * **[Usare i template](Template)**
 * **[Utilizzare il routing](Routing)**
+* **[Gestione file di configurazione](Gestione-file-di-configurazione)**
