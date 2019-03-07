@@ -14,3 +14,4 @@ applicazione indipendentemente dalla piattaforma.
 * **[Organizzazione del codice sorgente](Organizzazione-del-codice-sorgente)**
 * **[Configurazione oggetto App](Configurazione-oggetto-App)**
 * **[Creare un'applicazione](Creare-un-applicazione)**
+* **[Usare i template](Template)**
