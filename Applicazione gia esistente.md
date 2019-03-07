@@ -1,3 +1,0 @@
-# Configurare LoopHP per estendere una applicazione esistente
-
-Documentazione in sviluppo...
